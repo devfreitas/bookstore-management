@@ -7,7 +7,7 @@ def limpar_terminal() -> None:
     os.system("cls" if os.name == "nt" else "clear")
 limpar_terminal()
 
-con = oracledb.connect(user="rm563210", password="140706", dsn="oracle.fiap.com.br/orcl")
+con = oracledb.connect(user="x", password="x", dsn="x/orcl")
 cur = con.cursor()
 
 def cadastrar_livro() -> None:

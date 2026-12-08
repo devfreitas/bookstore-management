@@ -6,7 +6,7 @@ def limpar_terminal() -> None:
     os.system("cls" if os.name == "nt" else "clear")
 
 try:
-    conn = oracledb.connect(user = "rm563210", password = "140706", dsn = 'oracle.fiap.com.br:1521/ORCL')
+    conn = oracledb.connect(user = "x", password = "x", dsn = 'x/ORCL')
     inst_cadastro = conn.cursor()
     inst_consulta = conn.cursor()
     inst_alteracao = conn.cursor()

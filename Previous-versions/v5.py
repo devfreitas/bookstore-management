@@ -12,7 +12,7 @@ def limpar_terminal() -> None:
 limpar_terminal()
 
 try:
-    con = oracledb.connect(user = "rm563210", password = "140706", dsn = 'oracle.fiap.com.br:1521/ORCL')
+    con = oracledb.connect(user = "x", password = "x", dsn = 'x:1521/ORCL')
     inst_cadastro = con.cursor()
     inst_consulta = con.cursor()
     inst_alteracao = con.cursor()
