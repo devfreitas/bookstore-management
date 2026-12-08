@@ -1,13 +1,7 @@
 # Sistema de Gerenciamento de Livros
 
 Este projeto é um **Sistema de Gerenciamento de Livros** desenvolvido em Python, com foco na manipulação de dados em um banco de dados **Oracle**. Ele implementa todas as operações CRUD (Create, Read, Update, Delete) de forma interativa via console (CLI).
-O principal destaque do sistema é sua flexibilidade na **visualização e filtragem de dados**, permitindo buscas por texto, por valores numéricos com operadores relacionais e até mesmo a **exportação dos resultados** para arquivos **CSV** ou **Excel**.
-
-### Desenvolvedor 
-* **Nome:** Rafael de Freitas Moraes
-* **GitHub:** <a href="https://github.com/devfreitas" target="_blank">DevFreitas</a>
-
----
+O principal destaque do sistema é sua flexibilidade na **visualização e filtragem de dados**, permitindo buscas por texto, por valores numéricos com operadores relacionais e a **exportação dos resultados** para arquivos **CSV** ou **Excel**.
 
 ## Tecnologias Utilizadas
 
@@ -18,8 +12,6 @@ O principal destaque do sistema é sua flexibilidade na **visualização e filtr
     * `pandas`: Utilizada para a criação e exportação dos dados para o formato Excel (`.xlsx`).
     * `csv`: Utilizada para a exportação dos dados para o formato CSV.
     * `datetime`: Para manipulação e formatação das datas de publicação.
-
----
 
 ## Instalação e Configuração
 
@@ -45,10 +37,9 @@ pip install openpyxl
 ```
 
 # Versões
-Este repositório contém diversas versões do sistema. O arquivo principal e mais recente, que implementa todas as funcionalidades descritas, é:
+Este repositório contém diversas versões do sistema. O arquivo principal e mais recente, que implementa todas as funcionalidades descritas, é: [Main.py](https://github.com/devfreitas/bookstores-management/main.py)
 
-**Versão mais recente (recomendada)**
+> **Dica:** Para acessar outras versões, explore o diretório raiz do repositório e explore /Previous-versions.
 
-[Versão 6](https://github.com/devfreitas/project_python/blob/main/v6.py)
-
-> **Dica:** Para acessar outras versões, explore o diretório raiz do repositório.
+## License
+Este projeto foi desenvolvido para fins educacionais como parte do curso de Análise e Desenvolvimento de Sistemas pela FIAP.
